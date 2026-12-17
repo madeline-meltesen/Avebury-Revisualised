@@ -1,5 +1,5 @@
 // Set up the map
-var mymap = L.map("map").setView([51.4286, -1.8547], 17);
+var mymap = L.map("map").setView([51.4286, -1.8549], 17);
 
 // Add basemaps
 var streets = L.tileLayer(
