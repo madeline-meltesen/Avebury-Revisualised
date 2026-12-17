@@ -61,7 +61,7 @@ var ZoomOutControl = L.Control.extend({
         var button = L.DomUtil.create("button", "custom-button");
         button.title = "Reset view";
         button.onclick = function () {
-            map.setView([51.4286, -1.8547], 17);
+            map.setView([51.4286, -1.8549], 17);
         };
         return button;
     }
